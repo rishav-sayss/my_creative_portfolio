@@ -1,11 +1,15 @@
-import Image from "next/image";
+'use client'
+
+import InfiniteCrousel from "@/component/InfiniteCrousel";
+import { projects } from "@/data/projects";
+ 
 
 export default function Home() {
+ 
+
   return (
-  <main>
-    <h1>
-      hello everyone
-    </h1>
-  </main>
+    <main className="  h-[300vh]  bg-black w-full">
+    <InfiniteCrousel projects={projects} />
+    </main>
   );
 }
