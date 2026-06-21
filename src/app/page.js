@@ -8,7 +8,7 @@ export default function Home() {
  
 
   return (
-    <main className="  h-[300vh]  bg-black w-full">
+    <main className="  h-[300vh]  bg-white w-full">
     <InfiniteCrousel projects={projects} />
     </main>
   );
